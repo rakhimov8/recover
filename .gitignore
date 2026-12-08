@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+# never commit scan results - they contain data from real disks
+recovered/
+fragments.bin
+report.csv
+*.img
+*.dd
+out/

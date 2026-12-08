@@ -3,6 +3,14 @@
 Find and rebuild **deleted plain-text files** straight from the disk — even when
 they are fragmented and ordinary undelete tools say the file is damaged.
 
+<p align="center">
+  <a href="https://github.com/rakhimov8/recover/releases/latest/download/recover.exe">
+    <img src="https://img.shields.io/badge/Download-recover.exe%20for%20Windows-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download recover.exe for Windows">
+  </a>
+  <br>
+  <sub>No installation · no Python needed · <a href="https://github.com/rakhimov8/recover/releases">all versions</a></sub>
+</p>
+
 ```
 recover scan C: -o E:\recovered -k "a word that was in the file"
 ```

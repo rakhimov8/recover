@@ -5,7 +5,7 @@ they are fragmented and ordinary undelete tools say the file is damaged.
 
 <p align="center">
   <a href="https://github.com/rakhimov8/recover/releases/latest/download/recover.exe">
-    <img src="https://img.shields.io/badge/Download-recover.exe%20for%20Windows-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download recover.exe for Windows">
+    <img src="assets/download.svg" width="320" alt="Download recover.exe for Windows">
   </a>
   <br>
   <sub>No installation · no Python needed · <a href="https://github.com/rakhimov8/recover/releases">all versions</a></sub>
